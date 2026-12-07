@@ -12,16 +12,16 @@ Very Easy
 
 ## O que eu aprendi
 - Identifiquei o serviço SMB através de enumeração com Nmap.
-- Aprendi o que o SMB permite compartilhamento de arquivos e recursos em sistemas Windows.
+- Aprendi que o SMB permite compartilhamento de arquivos e recursos em sistemas Windows.
 - Enumerei os compartilhamentos disponíveis no servidor.
 - Acessei um compartilhamento sem autenticação.
 - Localizei e capturei a flag.
 - Reforcei a importância da enumeração antes de qualquer tentativa de exploração.
 
 ## Comandos utilizados
-- nmap -sV <IP>
+- `nmap -sV <IP>`
 - smbclient -L `//<IP>`
-- smbclient `//<IP>//<compartilhamento`
+- smbclient `//<IP>/<compartilhamento>`
 
 ## Conceitos estudados
 - Enumeração de serviços
@@ -33,7 +33,7 @@ Very Easy
 - Desabilitar acesso anônimo a compartilhamentos SMB.
 - Aplicar o princípio de menor privilégio.
 - Restringir os compartilhamentos desnecessários.
-- Mantes o SMB atualizado e monitorado.
+- Manter o SMB atualizado e monitorado.
 
 ## Tempo de resolução 
 20 minutos 
