@@ -1,7 +1,7 @@
 # Vaccine
 
 ## Plataforma
-Hack The Box — Starting Point
+Hack The Box (Starting Point)
 
 ## Dificuldade
 Very Easy (Tier 2)
@@ -11,7 +11,7 @@ Very Easy (Tier 2)
 - FTP
 - John the Ripper
 - Burp Suite
-- SQLmap
+- sqlmap
 - Netcat
 - SSH
 - Vim
@@ -21,10 +21,10 @@ Very Easy (Tier 2)
 - Explorei o acesso anônimo ao FTP para obter um arquivo ZIP protegido por senha
 - Utilizei o John the Ripper para recuperar a senha do arquivo ZIP
 - Analisei o código-fonte PHP da aplicação e compreendi seu mecanismo de autenticação
-- Utilize o Burp Suite para interceptar e salvar uma requisição HTTP autenticada
+- Utilizei o Burp Suite para interceptar e salvar uma requisição HTTP autenticada
 - Identifiquei e explorei uma vulnerabilidade de SQL Injection no parâmetro `search`
 - Identifiquei o PostgreSQL como banco de dados utilizado pela aplicação
-- Utilizei o SQLmap com a opção `--os-shell` para obter execução de comandos no sistema operacional como usuário `postgres`
+- Utilizei o sqlmap com a opção `--os-shell` para obter execução de comandos no sistema operacional como usuário `postgres`
 - Utilizei SSH para estabelecer uma sessão remota estável com o usuário `postgres`
 - Identifiquei uma configuração de sudo que permitia executar o Vim como root sobre um arquivo específico
 - Explorei o recurso de execução de comandos externos do Vim para realizar a escalada de privilégios até root
@@ -53,7 +53,7 @@ Very Easy (Tier 2)
 - Revisar regras de sudo e evitar conceder privilégios administrativos a editores de texto
 - Restringir o acesso SSH e aplicar políticas adequadas de autenticação
 
-## Tempo de Resolução
+## Tempo de resolução
 3 horas, 17 minutos e 23 segundos
 
 ## Data
