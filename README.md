@@ -7,27 +7,42 @@ Este repositório documenta minha evolução prática na área de ciberseguranç
 Meu objetivo não é apenas resolver desafios, mas compreender como eles funcionam, registrar o processo de investigação e consolidar o aprendizado adquirido em cada etapa.
 
 ## Objetivos
-- Desenvolver experiência prática em Cibersegurança.
-- Aprimorar habilidades de enumeração e análise.
-- Documentar o aprendizado de forma organizada.
-- Construir um histórico público da minha evolução técnica.
+
+- Desenvolver experiência prática em cibersegurança
+- Aprimorar habilidades de enumeração e análise
+- Documentar o aprendizado de forma organizada
+- Construir um histórico público da minha evolução técnica
+
+## Laboratórios
+
+| Máquina | Plataforma | Dificuldade | Principais conceitos |
+| --- | --- | --- | --- |
+| [Meow](Meow/) | Hack The Box (Starting Point) | Very Easy | Telnet, enumeração de serviços |
+| [Fawn](Fawn/) | Hack The Box (Starting Point) | Very Easy | FTP, acesso anônimo |
+| [Dancing](Dancing/) | Hack The Box (Starting Point) | Very Easy | SMB, compartilhamento de rede |
+| [Redeemer](Redeemer/) | Hack The Box (Starting Point) | Very Easy | Redis, banco de dados NoSQL |
+| [Appointment](Appointment/) | Hack The Box (Starting Point) | Very Easy | SQL Injection, MySQL |
+| [Sequel](Sequel/) | Hack The Box (Starting Point) | Very Easy | MySQL, MariaDB, acesso remoto |
+| [Crocodile](Crocodile/) | Hack The Box (Starting Point) | Very Easy | FTP, exposição de credenciais |
+| [Vaccine](Vaccine/) | Hack The Box (Starting Point) | Very Easy (Tier 2) | SQL Injection, RCE, escalada de privilégios |
 
 ## O que encontrará
 
 Cada laboratório contém:
 
-- Descrição da máquina
+- Plataforma e dificuldade
 - Ferramentas utilizadas
-- Comandos utilizados
-- Conceitos aprendidos
+- Aprendizados
+- Conceitos praticados
 - Mitigações
 
 ## Filosofia
 
 Mais importante do que capturar uma flag é entender:
-- Como o serviço funciona;
-- Por que a exploração foi possível;
-- Como esse problema poderia ser evitado em um ambiente real.
+
+- Como o serviço funciona
+- Por que a exploração foi possível
+- Como esse problema poderia ser evitado em um ambiente real
 
 Meu foco é aprender tanto a perspectiva ofensiva quanto a defensiva.
 
