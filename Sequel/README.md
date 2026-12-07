@@ -1,19 +1,19 @@
 # Sequel
 
-## Plataforma 
-Hack The Box
+## Plataforma
+Hack The Box (Starting Point)
 
 ## Dificuldade
 Very Easy
 
-## Ferramentas 
+## Ferramentas
 - Nmap
 - MySQL
 
 ## Aprendizados
-- Utilizando o Nmap descobri que o `MySQL` roda na porta 3306
-- Descobri o parâmetro `-sC` no Nmap que junto do `sV` traz identificação de versões e roda scripts padrão para varreduras mais profundas
-- Aprendi o uso do `root` no `MariaDB` para acessar sem precisar de senha
+- Descobri com o Nmap que o `MySQL` roda na porta 3306
+- Descobri o parâmetro `-sC` do Nmap, que roda scripts padrão para varreduras mais profundas, e o usei junto do `-sV`, que identifica versões
+- Aprendi que o usuário `root` do `MariaDB` estava configurado sem senha, o que permitiu o acesso
 
 ## Conceitos praticados
 - Enumeração de serviços
@@ -22,12 +22,12 @@ Very Easy
 - Acesso remoto ao banco de dados
 
 ## Mitigações
-- Definir uma senha forte para o usuário Root (Autenticação obrigatória)
+- Definir uma senha forte para o usuário `root` (autenticação obrigatória)
 - Desabilitar o acesso remoto ao banco de dados
-- Implementar regras de Firewall (Caso seja extremamente necessário que o banco de dados receba conexões externas)
+- Implementar regras de firewall, caso seja extremamente necessário que o banco de dados receba conexões externas
 
 ## Tempo de resolução
-41 minutos 
+41 minutos
 
 ## Data
 06-09-2026
