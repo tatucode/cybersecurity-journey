@@ -1,40 +1,40 @@
 # Crocodile
 
-## Plataforma 
-Hack The Box
+## Plataforma
+Hack The Box (Starting Point)
 
 ## Dificuldade
 Very Easy
 
-## Ferramentas 
+## Ferramentas
 - Nmap
 - FTP
 
 ## Aprendizados
-- Identifiquei os serviços disponíveis através de enumeração com Nmap;
-- Identifiquei que o FTP permitia acesso anônimo;
-- Encontrei arquivos contendo possíveis credenciais através do FTP;
-- Descobri a página de login na aplicação web;
-- Utilizei as credenciais encontradas para acessar o painel de administrador e recuperar a flag.
+- Identifiquei os serviços disponíveis por meio de enumeração com Nmap
+- Identifiquei que o FTP permitia acesso anônimo
+- Encontrei arquivos contendo possíveis credenciais por meio do FTP
+- Descobri a página de login na aplicação web
+- Utilizei as credenciais encontradas para acessar o painel de administrador e recuperar a flag
 
 ## Comandos utilizados
 - `nmap -sC -sV <IP>`
-- `FTP <IP>`
+- `ftp <IP>`
 - `get <arquivo>`
 
 ## Conceitos praticados
-- Enumeração de serviços;
-- FTP;
-- Acesso anônimo;
-- Enumeração de arquivos;
-- Exposição de credenciais;
-- Autenticação web.
+- Enumeração de serviços
+- FTP
+- Acesso anônimo
+- Enumeração de arquivos
+- Exposição de credenciais
+- Autenticação web
 
 ## Mitigações
-- Desabilitar acesso anônimo ao FTP;
-- Não armazenar credenciais em arquivos expostos;
-- Restringir acesso aos serviços
-- Implementação e utilização de autenticação multifator
+- Desabilitar o acesso anônimo ao FTP
+- Não armazenar credenciais em arquivos expostos
+- Restringir o acesso aos serviços
+- Implementar e utilizar autenticação multifator
 
 ## Tempo de resolução
 25 minutos
